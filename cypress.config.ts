@@ -2,6 +2,7 @@ import { defineConfig } from 'cypress';
 
 export default defineConfig({
   e2e: {
+    baseUrl: 'http://localhost:4321',
     video: false,
     setupNodeEvents(on, _config) {
       on('task', {
